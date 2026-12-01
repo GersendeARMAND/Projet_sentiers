@@ -1,24 +1,24 @@
 1. Contexte et commanditaire
-Elle a déjà un site qui ne correspond plus à ses attentes : elle est confrontée à quelques problèmes. Le site actuel date d'une décennie, n'est pas responsive et sans mises à jour. La documentation n'est pas centralisée ; et souhaiterait que les informations pour chaque randonnée soient renseignées sur le site pour (éviter que les mêmes questions ne reviennent) faciliter l'utilisation des bénévoles et randonneurs. Enfin, rendre possible les inscriptions sur son site.
 
-
-
-- le site date d'une décennie, il n'est pas responsive et n'a plus été mise à jour depuis très longtemps. 
-- La documentation est dispersée : Il faut numériser les fiches papier,centraliser les informations dans une application unique.
-- Une fonctionnalité du site, pour pouvoir rechercher une randonnée en fonction de certains critères tels que le niveau, la durée, le point de départ, l'état du sentier et la météo.
-- Pouvoir offrir la possibilité aux utilisateurs de s'inscrire aux sorties directement via le site.
-
-En partant de l'idée de son ancien site internet de randonnées, nous avons comme consigne
+L'association "Sentiers" représentée par Mme Josiane, souhaite réaliser une refonte de son site web.
+Elle a déjà un site qui ne correspond plus à ses attentes : elle est confrontée à quelques problèmes. Le site actuel date d'une décennie, n'est pas responsive et sans mises à jour. La documentation n'est pas centralisée ; et elle souhaiterait que les informations pour chaque randonnée soient renseignées sur le site pour éviter que les mêmes questions ne reviennent aux bénévoles. Enfin, permettre aux visiteurs du site, de pouvoir consulter et s'inscrire facilement aux différentes sorties, randonnées organisées.
 
 2. Objectifs du projet (3 au plus, mesurables)
     - Créer un site responsive, affichage adaptée sur PC, tablette et mobile.
-    - La documentation est dispersée : Il faut numériser les fiches papier,centraliser les informations dans une application unique.
+    - Numérisation des fiches papier, centralisation des informations dans une application unique.
     - Pouvoir offrir la possibilité aux utilisateurs de s'inscrire aux sorties directement via le site, en fonction de leur niveau.
 
 3. Utilisateurs cibles (2 ou 3 personas : qui, besoin, frein)
+    - Sylvie, 63 ans, retraîtée, vit seule et est adhérente à l'association. Elle aime réaliser des sorties en groupe. Débutante en randonnée.
+    Son outil de navigation est principalement le smartphone. 2/5 son aisance avec le numérique. Ce qui la dérange et qu'elle a du mal à lire sur petit ecran.
+    Elle voudrait faire de nouvelles rencontres pour randonner.
 
+    - Christian, 36 ans, militaire, vit en couple, vient tout fraîchement d'arriver sur l'île. Il aime faire des randonnées pendant ses vacances, il souhaiterait trouver une application fiable qui lui permettrait de découvrir les randonnées de l'île. 5/5 : il est à l'aise avec l'informatique. Il aime bien avoir accès au maximum de données sur les randonnées, lui facilitant sa prise de décision.
 
 4. Périmètre : ce qui est inclus / ce qui est exclu
+
+
+
 5. Contraintes : délais, technique, accessibilité, RGPD, éco-conception
 6. Risques et parades
 7. Organisation de l'équipe et planning des jalons
