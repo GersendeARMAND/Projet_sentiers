@@ -10,7 +10,7 @@ Elle a déjà un site qui ne correspond plus à ses attentes : elle est confront
 
 3. Utilisateurs cibles (2 ou 3 personas : qui, besoin, frein)
     - Sylvie, 63 ans, retraîtée, vit seule et est adhérente à l'association. Elle aime réaliser des sorties en groupe. Débutante en randonnée.
-    Son outil de navigation est principalement le smartphone. 2/5 son aisance avec le numérique. Ce qui la dérange et qu'elle a du mal à lire sur petit ecran.
+    Son outil de navigation est principalement le smartphone. 2/5 son aisance avec le numérique. Ce qui la dérange est qu'elle a du mal à lire sur petit ecran.
     Elle voudrait faire de nouvelles rencontres pour randonner.
 
     - Christian, 36 ans, militaire, vit en couple, vient tout fraîchement d'arriver sur l'île. Il aime faire des randonnées pendant ses vacances, il souhaiterait trouver une application fiable qui lui permettrait de découvrir les randonnées de l'île. 5/5 : il est à l'aise avec l'informatique. Il aime bien avoir accès au maximum de données sur les randonnées, lui facilitant sa prise de décision.
