@@ -68,3 +68,16 @@ Son objectif : Trouver une randonnée facile, qui dure 2h max.
 | Ce qu'elle ressent | Elle se sent un peu perdue | Elle est désorientée et craint de faire le mauvais choix | De la frustration et de la panique | Submergée | de l'énervement |  
 | Irritants | Elle y passe trop de temps à faire le tour, à survoler toutes les options. Le site n'est pas responsive. | Si elle clique sur le mauvais lien : elle devra retourner à la page précédente ou aller directement à l'accueil, et recommencer. | Une publicité à chaque clic | Elle ne peut pas filtrer le niveau et la durée | Devoir scroller vers le haut/le bas pour faire sa sélection. |
 | Opportunités pour notre produit | Faire un site responsive ; une page d'accueil mieux organisée, plus accessible | Proposer moins de choix et qu'ils soient plus concis | Générer un filtrage intuitif : coloré par niveau, et au survol, s'afficherait sa distance, sa durée, et son dénivelé. | Réaliser une interface plus ergonomique ; faciliter le choix d'utilisateurs selon ses critères | Un système de filtres qui fait déjà un plus gros tri : pour afficher que les informations pertinentes |  
+
+Comparatif :
+| Critères | Site 1 | Site 2 | Site 3 |  
+|:--------:|:------:|:------:|:------:|  
+| Temps pour réussir le scénario | X | 28s | 24s |  
+| Réussi sans aide ? | X | Oui | Oui |  
+| Informations disponibles sur le sentier | X | Le nom ; nombre de Kms ; dénivelé positif et dénivelé négatif ; la durée ; le niveau ; l'altitude ; le type ; commodités | le sport ; la difficulté ; la distance ; le dénivelé positif ; la durée ; des photos ; description de la randonnée ; tracé du sentier sur une carte ; courbe du dénivelé sur la distance ; avis et notes sur 5 ; lien guidage GPS vers le point de départ |  
+| Filtres et recherches proposés | X | Distance, durée ; niveau ; dénivelé ; activités ; type de tracés ; rechercher dans toutes les langues | Sport ; difficulté ; durée ; distance ; thème ; dénivelé ; note |  
+| État du sentier et météo | X | pas d'état du sentier ; météo accessible sous abonnement | État du sentier dans la description mais pas en temps réel. Pas d'informations pour la météo |  
+| Lisibilité sur téléphone (texte, boutons) | X | Bonne | Excellente |  
+| Poids de la page d'accueil (outils de développement, onglet Réseau) | X | 1.6MB | 2.3MB |  
+| Ce qu'on veut reprendre | X | Tracé GPS ; le code couleur pour les niveaux ;  | Lisibilité ; la carte ainsi que la vue satellite ; les points d'intérêts ; système first mobile  |  
+| Ce qu'on veut éviter | X | les autres sports que la randonnée | format de cards avec photos trop grandes ; |  
