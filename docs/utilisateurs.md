@@ -58,12 +58,13 @@ Une citation : "Punaise, j'en ai marre de ce téléphone !"
 Source de ces informations : réponses rapportées par le client. 
 
 Parcours
-Sylvie sur randopitons.re :  
+Sylvie sur randopitons.re :
+Son objectif : Trouver une randonnée facile, qui dure 2h max.
 |         | Étape 1 | Étape 2 | Étape 3 | Étape 4 | Étape 5 |  
 |:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|  
-| Ce qu'elle fait |  | | | | |  
-| Où (outil, lieu) | | | | | |  
-| Ce qu'elle pense | | | | | |  
-| Ce qu'elle ressent | | | | | |  
-| Irritants | | | | | |
-| Opportunités pour notre produit | | | | | |  
+| Ce qu'elle fait | Elle va sur [site de randopitons.re](https://randopitons.re/) | Elle clique sur "Randonnées" | Elle clique sur "liste complète" | Elle choisit le secteur Ouest | Il lui faudra jongler entre les colonnes "difficulté" et "durée" pour trouver, sa sélection de randonnée selon ses critères. |  
+| Où (outil, lieu) | Depuis son smartphone et de chez elle | Depuis son smartphone et de chez elle | Depuis son smartphone et de chez elle | Depuis son smartphone et de chez elle | Depuis son smartphone et de chez elle |  
+| Ce qu'elle pense | Elle pense que faire une recherche, n'est pas une chose aisée, pour elle : il y a énormément d'informations, difficile de s'y retrouver.| Un menu déroulant : elle se retrouve face à 16 choix | Énormément de randonnées listées, non -classées selon ses attentes (difficulté et durée) | C'est tout petit, peu d'espaces, va falloir faire de l'effort | Devoir scroller vers le bas ou vers le haut pour trouver la randonnée correspondante à son objectif : ça lui prend trop de temps. |  
+| Ce qu'elle ressent | Elle se sent un peu perdue | Elle est désorientée et craint de faire le mauvais choix | De la frustration et de la panique | Submergée | de l'énervement |  
+| Irritants | Elle y passe trop de temps à faire le tour, à survoler toutes les options. Le site n'est pas responsive. | Si elle clique sur le mauvais lien : elle devra retourner à la page précédente ou aller directement à l'accueil, et recommencer. | Une publicité à chaque clic | Elle ne peut pas filtrer le niveau et la durée | Devoir scroller vers le haut/le bas pour faire sa sélection. |
+| Opportunités pour notre produit | Faire un site responsive ; une page d'accueil mieux organisée, plus accessible | Proposer moins de choix et qu'ils soient plus concis | Générer un filtrage intuitif : coloré par niveau, et au survol, s'afficherait sa distance, sa durée, et son dénivelé. | Réaliser une interface plus ergonomique ; faciliter le choix d'utilisateurs selon ses critères | Un système de filtres qui fait déjà un plus gros tri : pour afficher que les informations pertinentes |  
