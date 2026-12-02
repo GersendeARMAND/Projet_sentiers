@@ -6,6 +6,7 @@ Présents :
 * Adrien RENAUD
 * Nicolas LEBRETON
 * Gersende ARMAND
+
 Objet de la réunion : Kick-off Réunion
 
 1. Ce que le client a dit (faits, pas d'interprétation) :
