@@ -59,29 +59,12 @@ Lot B : Gersende :
     + US2
     + US3
 
-Lot C : Éloi :
-+ US1.1 - B1 Consulter la liste des sentiers avec photo, difficulté, durée, denivellé, secteur
-    En tant que visiteur ou membre de l'association
-    Je veux pouvoir consulter la liste des sentiers
-    Afin de découvir les parcours disponibles et de reperer ceux qui correspondent à mon niveau
+Lot C : Éloi 
 
-    Etant donnée que je suis sur le site
-    quand je clique sur "liste de randonnées"
-    Alors la liste des randonnées s'affiche
-
-    Etant donnée que la liste des randonnées est affichée,
-    quand je parcours la liste,
-    alors je vois pour chaque randonnée son nom, son secteur, sa difficultén, sa durée, son denivellé avec une photos d'illustration.
-
-    Etant donnée que la liste des randonnées est affichée,
-    quand je clique sur "détails"
-    alors la fiche détaillée de la randonée s'affiche
-
-
-+ US1.2 - B4 Voir la fiche détaillée : description, étapes, équipement, accès, galerie
++ US1 - B4 Voir la fiche détaillée : description, étapes, équipement, accès, galerie
     En tant que visiteur ou membre de l'association
     je veux pouvoir consulter la fiche détaillée d'une randonnée
-    afin de savoir si le parcours me convient et de bien préparer ma sortie
+    afin de savoir si le parcours me convient et ainsi de bien préparer ma sortie
 
     Etant donnée que la liste des randonnées est affichée,
     quand je clique sur "détails"
@@ -89,16 +72,48 @@ Lot C : Éloi :
 
     Etant donné que je suis sur la fiche d'une randonnée
     quand je parcours la fiche,
-    alors je vois
+    alors je vois la description, les étapes, l'équipement et l'acccès
+
+    Etant donné qu'une randonnée contient des photos
+    Quand j'ouvre sa fiche détaillée
+    alors les photos d'affichent dans une galerie
 
 + US2 - B7 Savoir si le sentier est ouvert, fermé ou déconseillé
     En tant que visiteur ou membre 
+    En tant que visiteur ou membre de l'association
+    je veux pouvoir connaitre l'état du sentier
+    afin de choisir une randonnée praticable et eviter un déplacement inutile ou dangeureux
+
+    Etant donnée que l'état des sentier est mis a jours régulièrement
+    Quand j'ouvre la fiche détaillée
+    alors je vois écrit en toutes lettres "ouvert", "fermé" ou "déconseillé" avec un code couleur explicite
+
+    Etant donnée qu'un sentier est déclarer "fermé" ou "déconseillé"
+    quand j'ouvre la fiche détaillé
+    alors un message d'alerte avertit l'utilisateur
+
+    Etant donnée qu'un état est enregistré pour un sentier
+    quand j'ouvre sa fiche détaillée
+    alors je vois la date de la dernière mise a jours de cet état.
+
++ US3 - B5 Voir le point de départ sur une carte
+    En tant que visiteur ou membre de l'association
+    je veux pouvoir voir le point de départ d'une randonnée sur une carte
+    afin de savoir où me rendre
+
+    Etant donné que je suis sur la fiche détaillée d'une randonnée
+    quand j'arrive à la partie "point de départ"
+    alors une carte s'affiche avec un repère placé sur le point de départ
+
+    Etant donné que la carte est affichée
+    quand je zoom ou me déplace sur la carte
+    alors je peux voir les routes et les lieux autour du point de départ
+
+    Etant donné que je suis sur la fiche détaillée d'une randonnée quand la carte ne peux pas se charger
+    alors un message m'en informe et les coordonée du point de départ restent affichées.
 
 
-+ US3
-    En tant que membre habilité de l'association (administrateur)
-    Je veux créer et publier une nouvelle randonnée organisé sur le site
-    Afin de la rendre visible aux adhérents et aux visiteurs et ouvrir les inscriptions
+
 
 Lot D : Adrien :
     + US1
