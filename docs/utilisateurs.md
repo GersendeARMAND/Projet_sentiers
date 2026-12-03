@@ -80,4 +80,18 @@ Comparatif :
 | Lisibilité sur téléphone (texte, boutons) | X | Bonne | Excellente |  
 | Poids de la page d'accueil (outils de développement, onglet Réseau) | X | 1.6MB | 2.3MB |  
 | Ce qu'on veut reprendre | X | Tracé GPS ; le code couleur pour les niveaux ;  | Lisibilité ; la carte ainsi que la vue satellite ; les points d'intérêts ; système first mobile  |  
-| Ce qu'on veut éviter | X | les autres sports que la randonnée | format de cards avec photos trop grandes ; |  
+| Ce qu'on veut éviter | X | Les autres sports que la randonnée | Format de cards avec photos trop grandes |  
+
+Synthèse : 
++ Les trois besoins les plus importants des utilisateurs, avec le persona concerné :  
+    - Trouver une randonnée ;
+    - Un site responsive, ergonomique et plus accessible ;
+    - Trouver toutes les informations qui leur sont nécessaires.
++ Les trois idées retenues des sites comparés :  
+    - système first mobile,
+    - les points d'intérêts,
+    - le code couleur pour les différents niveaux.
++ Les trois pièges à éviter :  
+    - Autres sports que la randonnée, 
+    - Format de cards avec photos trop grandes,
+    - Y mettre trop d'informations, ce qui rend le site illisible.
