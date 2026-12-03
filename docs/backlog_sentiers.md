@@ -65,6 +65,46 @@ Lot C : Éloi :
     + US3
 
 Lot D : Adrien :
-    + US1
-    + US2
-    + US3
++  En tant que personne retraité débutante en randonnée, 
+   Je veux pouvoir m'inscrire facilement à une sortie,
+   Afin de ne plus perdre de temps au téléphone.
+
+   Étant donné que je suis mal entendente,
+   Quand je m'inscrit en ligne,
+   Alors j'évite les problèmes d'incompréhension par téléphone.
+    
+   Étant donné mon niveau,
+   Quand je souhaite m'inscrire à une sortie débutante,
+   Alors j'aimerai que le niveau soit préciser dans le formulaire d'inscription.
+
+
+  
+
++  En tant que personne expérimentée,
+   Je veux pouvoir enregistrer mes sentiers en favoris,
+   Afin de pouvoir les retrouver quand j'aurai envie de les pratiquer une seconde fois.
+
+   Étant donné que je suis pratiquant régulier,
+   Quand j'ouvre mon application,
+   Alors je voudrais que cela soit rapide pour retrouver une radonnée que j'ai déjà fait et non une perte de temps pour moi.
+
+   Étant donné que je ne veuille pas utlisier trop de batterie sur mon téléphone pendant une sortie,
+   Quand je suis sur une randonnée enregistée dans mes favoris, 
+   Alors j'aimerai pouvoir consulter les tracés des sentiers que j'ai mis en favoris en hors connexion.
+
+
+
++ En tant que nouvel utlisateur,
+  Je veux que l'adresse e-mail et le numéro de téléphone de "contact" soit bien visible,
+  Afin d'avoir un échange rapide avec les bénévoles de l'association.
+
+  Étant donné que les contacts sont bien visible,
+  Quand je souhaite avoir une information,
+  Alors je ne me perds pas plusieurs minutes sur le site.
+
+  Étant donné qu'il y a l'agenda et les actualités de l'association sur la première page,
+  Quand je souhaite participer à un évènement spécial,
+  Alors j'aurai l'information et je pourrais contacter un bénévole ou m'inscrire directement en ligne.
+   
+   
+  
