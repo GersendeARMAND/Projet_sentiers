@@ -112,9 +112,6 @@ Lot C : Éloi
     Etant donné que je suis sur la fiche détaillée d'une randonnée quand la carte ne peux pas se charger
     alors un message m'en informe et les coordonée du point de départ restent affichées.
 
-
-
-
 Lot D : Adrien :
     + US1
     + US2
