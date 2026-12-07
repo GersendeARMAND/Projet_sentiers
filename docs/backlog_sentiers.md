@@ -122,10 +122,59 @@ Critères d'acceptation
     Quand les résultats s'affichent,
     Alors les sentiers dont le nom commence par le terme saisi apparaissent en premier, avant ceux qui le contiennent seulement plus loin dans le nom, ou dans sa fiche détaillée.
 
-Lot C : Éloi :
-    + US1
-    + US2
-    + US3
+Lot C : Éloi 
+
++ US1 - B4 Voir la fiche détaillée : description, étapes, équipement, accès, galerie
+    En tant que visiteur ou membre de l'association
+    je veux pouvoir consulter la fiche détaillée d'une randonnée
+    afin de savoir si le parcours me convient et ainsi de bien préparer ma sortie
+
+    Etant donnée que la liste des randonnées est affichée,
+    quand je clique sur "détails"
+    alors la fiche détaillée de la randonée s'affiche avec sa description et ses étapes
+
+    Etant donné que je suis sur la fiche d'une randonnée
+    quand je parcours la fiche,
+    alors je vois la description, les étapes, l'équipement et l'acccès
+
+    Etant donné qu'une randonnée contient des photos
+    Quand j'ouvre sa fiche détaillée
+    alors les photos s'affichent dans une galerie
+
++ US2 - B7 Savoir si le sentier est ouvert, fermé ou déconseillé
+     
+    En tant que visiteur ou membre de l'association
+    je veux pouvoir connaitre l'état du sentier
+    afin de choisir une randonnée praticable et eviter un déplacement inutile ou dangeureux
+
+    Etant donnée que l'état des sentier est mis a jours régulièrement
+    Quand j'ouvre la fiche détaillée
+    alors je vois écrit en toutes lettres "ouvert", "fermé" ou "déconseillé" avec un code couleur explicite
+
+    Etant donnée qu'un sentier est déclaré "fermé" ou "déconseillé"
+    quand j'ouvre la fiche détaillée
+    alors un message d'alerte avertit l'utilisateur
+
+    Etant donnée qu'un état est enregistré pour un sentier
+    quand j'ouvre sa fiche détaillée
+    alors je vois la date de la dernière mise a jour de cet état.
+
++ US3 - B5 Voir le point de départ sur une carte
+    En tant que visiteur ou membre de l'association
+    je veux pouvoir voir le point de départ d'une randonnée sur une carte
+    afin de savoir où me rendre
+
+    Etant donné que je suis sur la fiche détaillée d'une randonnée
+    quand j'arrive à la partie "point de départ"
+    alors une carte s'affiche avec un repère placé sur le point de départ
+
+    Etant donné que la carte est affichée
+    quand je zoom ou me déplace sur la carte
+    alors je peux voir les routes et les lieux autour du point de départ
+
+    Etant donné que je suis sur la fiche détaillée d'une randonnée 
+    quand la carte ne peux pas se charger
+    alors un message m'en informe et les coordonées du point de départ restent affichées.
 
 Lot D : Adrien :
     + US1
