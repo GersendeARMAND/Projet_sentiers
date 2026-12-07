@@ -69,13 +69,13 @@ Lot D : Adrien :
    Je veux pouvoir m'inscrire facilement à une sortie,
    Afin de ne plus perdre de temps au téléphone.
 
-   Étant donné que je suis mal entendente,
-   Quand je m'inscrit en ligne,
+   Étant donné que je suis mal entendante,
+   Quand je m'inscris en ligne,
    Alors j'évite les problèmes d'incompréhension par téléphone.
     
    Étant donné mon niveau,
    Quand je souhaite m'inscrire à une sortie débutante,
-   Alors j'aimerai que le niveau soit préciser dans le formulaire d'inscription.
+   Alors j'aimerais que le niveau soit précisé dans le formulaire d'inscription.
 
 
   
@@ -86,25 +86,25 @@ Lot D : Adrien :
 
    Étant donné que je suis pratiquant régulier,
    Quand j'ouvre mon application,
-   Alors je voudrais que cela soit rapide pour retrouver une radonnée que j'ai déjà fait et non une perte de temps pour moi.
+   Alors je voudrais que cela soit rapide pour retrouver une radonnée que j'ai déjà faite et non une perte de temps pour moi.
 
-   Étant donné que je ne veuille pas utlisier trop de batterie sur mon téléphone pendant une sortie,
-   Quand je suis sur une randonnée enregistée dans mes favoris, 
-   Alors j'aimerai pouvoir consulter les tracés des sentiers que j'ai mis en favoris en hors connexion.
+   Étant donné que je ne veuille pas utliser trop de batterie sur mon téléphone pendant une sortie,
+   Quand je suis sur une randonnée enregistrée dans mes favoris, 
+   Alors j'aimerais pouvoir consulter les tracés des sentiers que j'ai mis en favoris en hors connexion.
 
 
 
 + En tant que nouvel utlisateur,
-  Je veux que l'adresse e-mail et le numéro de téléphone de "contact" soit bien visible,
+  Je veux que l'adresse e-mail et le numéro de téléphone de "contact" soient bien visibles,
   Afin d'avoir un échange rapide avec les bénévoles de l'association.
 
-  Étant donné que les contacts sont bien visible,
+  Étant donné que les contacts sont bien visibles,
   Quand je souhaite avoir une information,
-  Alors je ne me perds pas plusieurs minutes sur le site.
+  Alors je ne perds pas plusieurs minutes sur le site.
 
   Étant donné qu'il y a l'agenda et les actualités de l'association sur la première page,
   Quand je souhaite participer à un évènement spécial,
-  Alors j'aurai l'information et je pourrais contacter un bénévole ou m'inscrire directement en ligne.
+  Alors j'aurai l'information et je pourrai contacter un bénévole ou m'inscrire directement en ligne.
    
    
   
