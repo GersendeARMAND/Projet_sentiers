@@ -54,7 +54,7 @@
 + En tant que personne qui n'est pas à l'aise avec le numérique, je veux voir directement les informations sur les sorties sur la page d'accueil afin de pouvoir m'y inscrire :
     * étant donné l'affichage de l'agenda et de l'actualité de l'association sur la page d'accueil, quand je clique sur une sortie, alors les informations m'apparaissent
     * étant donné que le pied de page indique les coordonnées de l'association, quand je descends l'ascenceur d'une page, je retrouve le numéro de la secrétaire et celui de Guy
-    * étant donné que le site possède une page "plan du site", quand je clique sur son bouton placé dans l'entête, alors je retrouve l'accueil et les autres pages d'inscription
+    * étant donné que le site possède une page "rubriques", quand je clique sur son bouton placé dans l'entête, alors j'accède à la page souhaitée
   
 ### User story 2
 + En tant que personne ayant des problèmes de vue, je veux visualiser les informations facilement afin d'adhérer à l'association :
@@ -73,7 +73,7 @@ Lot B : Gersende :
     + US1
     + US2
     + US3
-
+git stau
 Lot C : Éloi :
     + US1
     + US2
