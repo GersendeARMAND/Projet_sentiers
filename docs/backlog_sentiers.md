@@ -76,10 +76,10 @@ Lot C : Éloi
 
     Etant donné qu'une randonnée contient des photos
     Quand j'ouvre sa fiche détaillée
-    alors les photos d'affichent dans une galerie
+    alors les photos s'affichent dans une galerie
 
 + US2 - B7 Savoir si le sentier est ouvert, fermé ou déconseillé
-    En tant que visiteur ou membre 
+     
     En tant que visiteur ou membre de l'association
     je veux pouvoir connaitre l'état du sentier
     afin de choisir une randonnée praticable et eviter un déplacement inutile ou dangeureux
@@ -88,13 +88,13 @@ Lot C : Éloi
     Quand j'ouvre la fiche détaillée
     alors je vois écrit en toutes lettres "ouvert", "fermé" ou "déconseillé" avec un code couleur explicite
 
-    Etant donnée qu'un sentier est déclarer "fermé" ou "déconseillé"
-    quand j'ouvre la fiche détaillé
+    Etant donnée qu'un sentier est déclaré "fermé" ou "déconseillé"
+    quand j'ouvre la fiche détaillée
     alors un message d'alerte avertit l'utilisateur
 
     Etant donnée qu'un état est enregistré pour un sentier
     quand j'ouvre sa fiche détaillée
-    alors je vois la date de la dernière mise a jours de cet état.
+    alors je vois la date de la dernière mise a jour de cet état.
 
 + US3 - B5 Voir le point de départ sur une carte
     En tant que visiteur ou membre de l'association
@@ -109,8 +109,9 @@ Lot C : Éloi
     quand je zoom ou me déplace sur la carte
     alors je peux voir les routes et les lieux autour du point de départ
 
-    Etant donné que je suis sur la fiche détaillée d'une randonnée quand la carte ne peux pas se charger
-    alors un message m'en informe et les coordonée du point de départ restent affichées.
+    Etant donné que je suis sur la fiche détaillée d'une randonnée 
+    quand la carte ne peux pas se charger
+    alors un message m'en informe et les coordonées du point de départ restent affichées.
 
 Lot D : Adrien :
     + US1
