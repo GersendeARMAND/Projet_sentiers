@@ -65,6 +65,9 @@ Lot C : Éloi :
     + US3
 
 Lot D : Adrien :
+
+Sorties et inscription: 
+
 +  En tant que personne retraité débutante en randonnée, 
    Je veux pouvoir m'inscrire facilement à une sortie,
    Afin de ne plus perdre de temps au téléphone.
@@ -78,7 +81,7 @@ Lot D : Adrien :
    Alors j'aimerai que le niveau soit préciser dans le formulaire d'inscription.
 
 
-  
+  Favoris :
 
 +  En tant que personne expérimentée,
    Je veux pouvoir enregistrer mes sentiers en favoris,
@@ -92,7 +95,7 @@ Lot D : Adrien :
    Quand je suis sur une randonnée enregistée dans mes favoris, 
    Alors j'aimerai pouvoir consulter les tracés des sentiers que j'ai mis en favoris en hors connexion.
 
-
+Contact :
 
 + En tant que nouvel utlisateur,
   Je veux que l'adresse e-mail et le numéro de téléphone de "contact" soit bien visible,
