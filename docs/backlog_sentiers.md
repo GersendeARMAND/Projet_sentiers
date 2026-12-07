@@ -49,19 +49,20 @@
         * Quand ils souhaitent des informations sur une sortie, 
         * Alors j'apprécierais pouvoir les assister dans leurs recherches d'informations et dans leurs démarches d'inscriptions.
     
-Lot A : Nicolas :
+## Lot A : Nicolas :
+### User story 1 
     + En tant que personne qui n'est pas à l'aise avec le numérique, je veux voir directement les informations sur les sorties sur la page d'accueil afin de pouvoir m'y inscrire :
         + étant donné l'affichage de l'agenda et de l'actualité de l'association sur la page d'accueil, quand je clique sur une sortie, alors les informations m'apparaissent
         + étant donné que le pied de page indique les coordonnées de l'association, quand je descends l'ascenceur d'une page, je retrouve le numéro de la secrétaire et celui de Guy
         + étant donné que le site possède une page "plan du site", quand je clique sur son bouton placé dans l'entête, alors je retrouve l'accueil et les autres pages d'inscription
   
-  
+  ### User story 2
     + En tant que personne ayant des problèmes de vue, je veux visualiser les informations facilement afin d'adhérer à l'association :
         + étant donné que les titres des rubriques de l'accueil sont suffisamment grands, quand je visualise cette page, alors je peux trouver l'accès à l'adhésion facilement 
         + étant donné que la taille du texte de la page d'accueil est suffisamment grand, quand je lis alors je n'ai pas besoin de zoomer
         + étant donné que l'arrière plan ne gène pas la visibilité des rubique, quand j'affiche les pages du site, alors je peux lire le texte facilement
   
-  
+  ### User story 3
     + En tant que personne qui n'est pas à l'aise avec le numérique, je veux que l'entête soit accessible afin de revenir facilement à l'accueil si je m'égare dans la recherche de sentiers par nom :
         + étant donné que je me trouve sur une page quand je clique sur le logo de l'assocation en entête alors je reviens vers la page d'acceuil
         + étant donné que je descend dans la page, quand j'utilise l'ascenceur vers le bas alors l'entête est toujours visible pour que je puisse revenir à l'acceuil
