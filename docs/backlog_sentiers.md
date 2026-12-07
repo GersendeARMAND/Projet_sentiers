@@ -73,7 +73,7 @@ Lot B : Gersende :
     + US1
     + US2
     + US3
-git stau
+    
 Lot C : Éloi :
     + US1
     + US2
