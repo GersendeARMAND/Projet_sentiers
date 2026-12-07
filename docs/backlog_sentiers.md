@@ -63,10 +63,12 @@
     * étant donné que l'arrière plan ne gène pas la visibilité des rubique, quand j'affiche les pages du site, alors je peux lire le texte facilement
   
 ### User story 3
-+ En tant que personne qui n'est pas à l'aise avec le numérique, je veux que l'entête soit accessible afin de revenir facilement à l'accueil si je m'égare dans la recherche de sentiers par nom :
-    * étant donné que je me trouve sur une page quand je clique sur le logo de l'assocation en entête alors je reviens vers la page d'acceuil
-    * étant donné que je descend dans la page, quand j'utilise l'ascenceur vers le bas alors l'entête est toujours visible pour que je puisse revenir à l'acceuil
-    * étant donné que perdu dans l'arborescence des pages du site, quand je clique sur le bouton "plant du site", alors je retrouve le chemin vers la recherche de sentiers par nom
++ En tant que personne qui n'est pas à l'aise avec le numérique, je veux que l'entête soit accessible afin de retrouver facilement mon cheminement si je m'égare dans la recherche de sentiers par nom :
+    * étant donné que je me trouve sur une page quand je clique sur le logo de l'assocation en entête alors je reviens vers la page d'acceuil où cette rubrique est visible
+    * étant donné que je descend dans la page, quand je navigue verticalement alors l'entête est toujours visible pour que je puisse revenir à l'acceuil
+    * étant donné que, perdu(e) dans l'arborescence des pages du site, quand je clique sur le bouton "plant du site", alors je retrouve le chemin vers la recherche de sentiers par nom
+    * étant donné qu'un bouton à 3 barres horizontales est placé dans l'entête, quand je clique sur ce bouton alors toutes les rubriques du site apparaissent dont les sentiers 
+    * étant donné que l'entête contient un bouton recherche (symbole loupe), quand je clique sur ce bouton alors je peux rechercher des sentiers en tappant leurs noms
 
 Lot B : Gersende : 
     + US1
