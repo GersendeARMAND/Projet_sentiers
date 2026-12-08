@@ -53,7 +53,7 @@ Lot A : Nicolas :
   ### User story 1 page d'accueil
 + En tant que personne qui n'est pas à l'aise avec le numérique, je veux voir directement les informations sur les sorties sur la page d'accueil afin de pouvoir m'y inscrire :
     * Étant donné l'affichage de l'agenda et de l'actualité de l'association sur la page d'accueil, quand je clique sur une sortie, alors les informations sur les sorties apparaissent.
-    * Étant donné que je peux zoomer sans déformer le texte, quand j'étire avec deux doigts sur l'écran, alors les informations de l'agenda restent lisibles.
+    * Étant donné que je consulte l'agenda des sorties sur un écran de smartphone, quand je zoom avec deux doigts sur l'écran, alors le texte s'agrandit et reste parfaitement lisible.
   
 ### User story 2 en-tête 
 + En tant que personne qui n'est pas à l'aise avec le numérique, je veux que l'en-tête soit accessible afin de retrouver facilement mon cheminement si je m'égare sur le site :
@@ -64,13 +64,13 @@ Lot A : Nicolas :
 
 ### user story 3 pied de page 
 +  En tant que membre de l'association et personne qui n'est pas à l'aise avec l'outil numérique, je veux retrouver les coordonnées de l'association dans le pied de page afin de les contacter depuis n'importe quelle page : 
-    * Étant donné que le pied de page indique les coordonnées de l'association (téléphone, mail), quand je scroll vers le bas d'une page, je retrouve le numéro de l'association.
-    * Étant donné que je consulte le site sur smartphone, quand je j'appuie sur le numéro de téléphone dans le pied de page, alors alors mon appareil me propose directement d'appeler l'association.
+    * Étant donné que le pied de page indique les coordonnées de l'association (téléphone, mail), quand je fais défiler vers le bas d'une page, je retrouve le numéro de l'association.
+    * Étant donné que je consulte le site sur smartphone, quand j'appuie sur le numéro de téléphone dans le pied de page, alors mon appareil me propose directement d'appeler l'association.
 
 ### user story 4 pied de page
 + En tant que membre de l'association et peu à l'aise avec le numérique, je veux accéder aux mentions légales depuis le pied de page afin de consulter les informations officielles de l'association 
-    * Étant donné que je souhaite vérifier la gestion de mes données personnelles, quand je clique sur "mentions légales" sur le pied de page, alors le texte réglementaire recherché s'affiche.
-    * Étant donné que je souhaite connaître qui est le responsable du site, quand je clique sur les "mentions légales", cette information m'est donnée.
+    * Étant donné que je souhaite vérifier la gestion de mes données personnelles, quand je clique sur le lien "mentions légales" sur le pied de page, alors le texte réglementaire recherché s'affiche.
+    * Étant donné que je souhaite connaître qui est le responsable du site, quand je clique sur le lien "mentions légales", cette information m'est clairement affichée.
 
 ### user story 5 navigation
 + En tant que membre de l'association peu à l'aise avec l'outil numérique souhaitant passer des actualités de l'association vers la recherche de sentiers, je veux naviguer entre le site vitrine et l'application afin de vivre une expérience simple et facile :
@@ -203,9 +203,17 @@ Sorties et inscriptions:
    Quand je souhaite m'inscrire à une sortie débutante,
    Alors j'aimerais que le niveau soit précisé dans le formulaire d'inscription.
 
+  + En tant que visiteur ou membre de l'association,
+   Je veux pouvoir m'inscrire sur une liste d'attente, lorsque la sortie est complète,
+   Afin de pouvoir prétendre à une place en cas de désistement
+
    Étant donné qu'il n'y a plus de places pour une sortie (complet : 12)
    Quand je souhaite m'inscrire en ligne à cette sortie,
-   Alors j'ai la possibilité de m'inscrire sur liste d'attente
+   Alors je me retrouve directement sur liste d'attente.
+   
+   Étant donné qu'un désistement est appris, et que je suis en tête de la liste d'attente,
+   Quand je reçois une notification où je dois confirmer ou non ma participation à la sortie en respectant le délai imparti,
+   Alors si je valide, je suis sur la liste principale.
 
   Favoris :
 
