@@ -50,26 +50,33 @@
         * Alors j'apprécierais pouvoir les assister dans leurs recherches d'informations et dans leurs démarches d'inscriptions.
     
 Lot A : Nicolas :
-  ### User story 1 
+  ### User story 1 page d'accueil
 + En tant que personne qui n'est pas à l'aise avec le numérique, je veux voir directement les informations sur les sorties sur la page d'accueil afin de pouvoir m'y inscrire :
-    * étant donné l'affichage de l'agenda et de l'actualité de l'association sur la page d'accueil, quand je clique sur une sortie, alors les informations m'apparaissent
-    * étant donné que le pied de page indique les coordonnées de l'association, quand je descends l'ascenceur d'une page, je retrouve le numéro de la secrétaire et celui de Guy
-    * étant donné que le site possède une page "rubriques", quand je clique sur son bouton placé dans l'entête, alors j'accède à la page souhaitée
+    * Étant donné l'affichage de l'agenda et de l'actualité de l'association sur la page d'accueil, quand je clique sur une sortie, alors les informations sur les sorties apparaissent.
+    * Étant donné que je consulte l'agenda des sorties sur un écran de smartphone, quand je zoom avec deux doigts sur l'écran, alors le texte s'agrandit et reste parfaitement lisible.
   
-### User story 2
-+ En tant que personne ayant des problèmes de vue, je veux visualiser les informations facilement afin d'adhérer à l'association :
-    * étant donné que les titres des rubriques de l'accueil sont suffisamment grands, quand je visualise cette page, alors je peux trouver l'accès à l'adhésion facilement 
-    * étant donné que la taille du texte de la page d'accueil est suffisamment grand, quand je lis alors je n'ai pas besoin de zoomer
-    * étant donné que l'arrière plan ne gène pas la visibilité des rubriques, quand j'affiche les pages du site, alors je peux lire le texte facilement
-  
-### User story 3
-+ En tant que personne qui n'est pas à l'aise avec le numérique, je veux que l'entête soit accessible afin de retrouver facilement mon cheminement si je m'égare dans la recherche de sentiers par nom :
-    * étant donné que je me trouve sur une page, quand je clique sur le logo de l'assocation en entête alors je reviens vers la page d'accueil où cette rubrique est visible
-    * étant donné que je descends dans la page, quand je navigue verticalement alors l'entête est toujours visible pour que je puisse revenir à l'accueil
-    * étant donné qu'un bouton à 3 barres horizontales est placé dans l'entête, quand je clique sur ce bouton alors toutes les rubriques du site apparaissent dont les sentiers 
-    * étant donné que l'entête contient un bouton recherche (symbole loupe), quand je clique sur ce bouton alors je peux rechercher des sentiers en tapant leurs noms
+### User story 2 en-tête 
++ En tant que personne qui n'est pas à l'aise avec le numérique, je veux que l'en-tête soit accessible afin de retrouver facilement mon cheminement si je m'égare sur le site :
+    * Étant donné que je me trouve sur n'importe quelle page du site, quand je clique sur le logo de l'assocation placé sur l'en-tête alors je reviens vers la page d'accueil.
+    * Étant donné que je scroll vers le bas de page, quand je navigue verticalement alors l'entête est toujours visible pour que je puisse revenir à l'accueil.
+    * Étant donné qu'un bouton (menu hamburger) est placé dans l'en-tête, quand je clique sur ce bouton alors toutes les rubriques du site apparaissent dont l'agenda des sorties ou la recherche de sentiers.
+    * Étant donné que l'en-tête contient un bouton recherche (symbole loupe), quand je clique sur ce bouton alors je peux rechercher un sentier en tapant son nom.
 
- 
+### user story 3 pied de page 
++  En tant que membre de l'association et personne qui n'est pas à l'aise avec l'outil numérique, je veux retrouver les coordonnées de l'association dans le pied de page afin de les contacter depuis n'importe quelle page : 
+    * Étant donné que le pied de page indique les coordonnées de l'association (téléphone, mail), quand je fais défiler vers le bas d'une page, je retrouve le numéro de l'association.
+    * Étant donné que je consulte le site sur smartphone, quand j'appuie sur le numéro de téléphone dans le pied de page, alors mon appareil me propose directement d'appeler l'association.
+
+### user story 4 pied de page
++ En tant que membre de l'association et peu à l'aise avec le numérique, je veux accéder aux mentions légales depuis le pied de page afin de consulter les informations officielles de l'association 
+    * Étant donné que je souhaite vérifier la gestion de mes données personnelles, quand je clique sur le lien "mentions légales" sur le pied de page, alors le texte réglementaire recherché s'affiche.
+    * Étant donné que je souhaite connaître qui est le responsable du site, quand je clique sur le lien "mentions légales", cette information m'est clairement affichée.
+
+### user story 5 navigation
++ En tant que membre de l'association peu à l'aise avec l'outil numérique souhaitant passer des actualités de l'association vers la recherche de sentiers, je veux naviguer entre le site vitrine et l'application afin de vivre une expérience simple et facile :
+    * Étant donné que je me trouve sur le site vitrine, quand je clique sur le bouton d'accès aux sentiers alors l'application "sentiers" s'ouvre dans le même onglet avec la même charte graphique.
+    * Étant donné que je me trouve sur l'application web, si je souhaite revenir au site vitrine, quand je clique sur le bouton d'accès au site vitrine, alors ce dernier s'ouvre dans le même onglet.
+
 Lot B : Gersende : user stories (liste, filtres, recherche)
 
 * US1 - B1 : Consulter la liste des sentiers avec photo, difficulté, durée, dénivelé, secteur :  
@@ -81,25 +88,25 @@ Lot B : Gersende : user stories (liste, filtres, recherche)
 Critères d'acceptation :  
 1.  Étant donné que j'ouvre la page « Sentiers » sur mon smartphone,
     Quand la page a fini de charger,
-    Alors les 30 sentiers s'affichent sous forme de cartes. Chaque carte montre directement la photo, le nom, la difficulté, la durée, le dénivelé et le secteur.
-2.  Étant donné que je consulte une carte de sentier,
+    Alors les 30 sentiers s'affichent sous forme de cards. Chaque card montre directement la photo, le nom, la difficulté, la durée, le dénivelé et le secteur.
+2.  Étant donné que je consulte une card de sentier,
     Quand je lis sa difficulté, 
     Alors celle-ci est précisée (Facile, Moyen ou Difficile) et pas seulement indiquée par une couleur ou une icône. La photo a un texte alternatif qui reprend le nom du sentier si elle ne s'affiche pas après le chargement de la page.
 3.  Étant donné qu'un sentier m'intéresse,
-    Quand je touche sa carte (ou que je l'atteins avec la touche Tab puis que j'appuie sur Entrée), alors sa fiche détaillée s'ouvre. Toute la carte est cliquable, pas seulement le nom.
+    Quand je touche sa card (ou que je l'atteins avec la touche Tab puis que j'appuie sur Entrée), alors sa fiche détaillée s'ouvre. Toute la card est cliquable, pas seulement le nom.
 
 * US2 - B2 : Filtrer par difficulté, durée, secteur, et trier
 
 En tant que randonneur expérimenté arrivé récemment sur l'île,
-Je veux filtrer les sentiers par difficulté, durée et secteur, puis les trier par dénivelé,
+Je veux filtrer les sentiers par difficulté, durée, secteur et dénivelé,
 Afin de construire un programme de sorties progressif en commençant par les sentiers les moins exigeants.
 
-Critères d'acceptation
+Critères d'acceptation :
 1.  Étant donné que je suis sur la liste des sentiers,
     Quand je combine plusieurs filtres (par exemple « Difficile » + secteur « Ouest » + durée « 4 h et plus »),
     Alors la liste ne garde que les sentiers qui respectent tous les filtres choisis et indique le nombre de résultats (par exemple « 4 sentiers »).
 2.  Étant donné que des sentiers sont affichés suite à l'application de mes filtres,
-    Quand j'active le tri par Dénivelé positif (D+)
+    Quand j'active le tri par exemple, par Dénivelé positif (D+)
     Alors les sentiers s'ordonnent par défaut du plus faible dénivelé au plus élevé (tri croissant) afin de me permettre d'identifier immédiatement les parcours les moins exigeants. Je peux inverser l'ordre (du plus élevé au plus faible) en cliquant à nouveau sur l'option de tri.
 3.  Étant donné que les filtres choisis ne correspondent à aucun sentier,  
     Quand la liste se met à jour,
@@ -111,7 +118,7 @@ En tant que moniteur de randonnée,
 Je veux retrouver un sentier en tapant tout ou partie de son nom,
 Afin de répondre vite à un adhérent ou de préparer une sortie, même en déplacement sur mon téléphone.
 
-Critères d'acceptation
+Critères d'acceptation :
 1.  Étant donné que je suis sur la liste des sentiers,
     Quand je tape au moins 2 caractères dans la barre de recherche,
     Alors la liste se réduit au fur et à mesure de la saisie aux sentiers dont le nom contient ce texte, sans que j'aie besoin de valider.
@@ -147,7 +154,7 @@ Lot C : Éloi
     je veux pouvoir connaitre l'état du sentier
     afin de choisir une randonnée praticable et eviter un déplacement inutile ou dangeureux
 
-    Etant donnée que l'état des sentier est mis a jours régulièrement
+    Etant donnée que l'état des sentiers est mis à jour régulièrement
     Quand j'ouvre la fiche détaillée
     alors je vois écrit en toutes lettres "ouvert", "fermé" ou "déconseillé" avec un code couleur explicite
 
@@ -180,18 +187,33 @@ Lot D : Adrien :
 
 Sorties et inscriptions: 
 
-+  En tant que personne retraité débutante en randonnée, 
-   Je veux pouvoir m'inscrire facilement à une sortie,
-   Afin de ne plus perdre de temps au téléphone.
-
-   Étant donné que je suis mal entendante,
-   Quand je m'inscris en ligne,
-   Alors j'évite les problèmes d'incompréhension par téléphone.
++  En tant que visiteur ou membre de l'association,
+    Je veux pouvoir m'inscrire facilement à une sortie, soit en ligne, soit par téléphone,
+    Afin de participer à une sortie correspondant à mes disponibilités et à mon niveau.
     
+   Étant donné que je souhaite participer à une sortie,
+   Quand j'accède au formulaire d'inscription,
+   Alors je peux m'inscrire simplement et rapidement à tout moment, y compris en dehors des horaires de permanence de la secrétaire, sous réserve que les inscriptions soient ouvertes.
+
+   Étant donné que j'ai peu d'aisance en informatique,
+   Quand je suis sur la fiche de sortie,
+   Alors les coordonnées de l'association sont affichée afin de pouvoir m'inscrire via appel téléphonique
+
    Étant donné mon niveau,
    Quand je souhaite m'inscrire à une sortie débutante,
    Alors j'aimerais que le niveau soit précisé dans le formulaire d'inscription.
 
+  + En tant que visiteur ou membre de l'association,
+   Je veux pouvoir m'inscrire sur une liste d'attente, lorsque la sortie est complète,
+   Afin de pouvoir prétendre à une place en cas de désistement
+
+   Étant donné qu'il n'y a plus de places pour une sortie (complet : 12)
+   Quand je souhaite m'inscrire en ligne à cette sortie,
+   Alors je me retrouve directement sur liste d'attente.
+   
+   Étant donné qu'un désistement est appris, et que je suis en tête de la liste d'attente,
+   Quand je reçois une notification où je dois confirmer ou non ma participation à la sortie en respectant le délai imparti,
+   Alors si je valide, je suis sur la liste principale.
 
   Favoris :
 
@@ -201,7 +223,7 @@ Sorties et inscriptions:
 
    Étant donné que je suis pratiquant régulier,
    Quand j'ouvre mon application,
-   Alors je voudrais que cela soit rapide pour retrouver une radonnée que j'ai déjà faite et non une perte de temps pour moi.
+   Alors je voudrais que cela soit rapide pour retrouver une randonnée que j'ai déjà faite et non une perte de temps pour moi.
 
    Étant donné que je ne veuille pas utliser trop de batterie sur mon téléphone pendant une sortie,
    Quand je suis sur une randonnée enregistrée dans mes favoris, 
