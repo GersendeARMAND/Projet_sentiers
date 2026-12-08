@@ -177,6 +177,9 @@ Lot C : Éloi
     alors un message m'en informe et les coordonées du point de départ restent affichées.
 
 Lot D : Adrien :
+
+Sorties et inscriptions: 
+
 +  En tant que personne retraité débutante en randonnée, 
    Je veux pouvoir m'inscrire facilement à une sortie,
    Afin de ne plus perdre de temps au téléphone.
@@ -190,7 +193,7 @@ Lot D : Adrien :
    Alors j'aimerais que le niveau soit précisé dans le formulaire d'inscription.
 
 
-  
+  Favoris :
 
 +  En tant que personne expérimentée,
    Je veux pouvoir enregistrer mes sentiers en favoris,
@@ -205,6 +208,7 @@ Lot D : Adrien :
    Alors j'aimerais pouvoir consulter les tracés des sentiers que j'ai mis en favoris en hors connexion.
 
 
+Contact : 
 
 + En tant que nouvel utlisateur,
   Je veux que l'adresse e-mail et le numéro de téléphone de "contact" soient bien visibles,
