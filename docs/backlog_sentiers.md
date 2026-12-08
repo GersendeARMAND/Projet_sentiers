@@ -50,26 +50,44 @@
         * Alors j'apprécierais pouvoir les assister dans leurs recherches d'informations et dans leurs démarches d'inscriptions.
     
 Lot A : Nicolas :
-  ### User story 1 
+  ### User story 1 page d'accueil
 + En tant que personne qui n'est pas à l'aise avec le numérique, je veux voir directement les informations sur les sorties sur la page d'accueil afin de pouvoir m'y inscrire :
     * étant donné l'affichage de l'agenda et de l'actualité de l'association sur la page d'accueil, quand je clique sur une sortie, alors les informations m'apparaissent
-    * étant donné que le pied de page indique les coordonnées de l'association, quand je descends l'ascenceur d'une page, je retrouve le numéro de la secrétaire et celui de Guy
-    * étant donné que le site possède une page "rubriques", quand je clique sur son bouton placé dans l'entête, alors j'accède à la page souhaitée
-  
-### User story 2
+ 
+### User story 2 page accueil/en-tête/pied de page
 + En tant que personne ayant des problèmes de vue, je veux visualiser les informations facilement afin d'adhérer à l'association :
     * étant donné que les titres des rubriques de l'accueil sont suffisamment grands, quand je visualise cette page, alors je peux trouver l'accès à l'adhésion facilement 
     * étant donné que la taille du texte de la page d'accueil est suffisamment grand, quand je lis alors je n'ai pas besoin de zoomer
-    * étant donné que l'arrière plan ne gène pas la visibilité des rubriques, quand j'affiche les pages du site, alors je peux lire le texte facilement
+    * étant donné que l'arrière plan ne gène pas la visibilité des rubriques, quand j'affiche la page d'accueil, alors je peux lire le texte facilement 
   
-### User story 3
-+ En tant que personne qui n'est pas à l'aise avec le numérique, je veux que l'entête soit accessible afin de retrouver facilement mon cheminement si je m'égare dans la recherche de sentiers par nom :
-    * étant donné que je me trouve sur une page, quand je clique sur le logo de l'assocation en entête alors je reviens vers la page d'acceuil où cette rubrique est visible
+### User story 3 en-tête 
++ En tant que personne qui n'est pas à l'aise avec le numérique, je veux que l'entête soit accessible afin de retrouver facilement mon cheminement si je m'égare sur le site :
+    * étant donné que je me trouve sur n'importe quelle page du site, quand je clique sur le logo de l'assocation placé sur l'en-tête alors je reviens vers la page d'accueil
     * étant donné que je descend dans la page, quand je navigue verticalement alors l'entête est toujours visible pour que je puisse revenir à l'accueil
-    * étant donné qu'un bouton à 3 barres horizontales est placé dans l'entête, quand je clique sur ce bouton alors toutes les rubriques du site apparaissent dont les sentiers 
-    * étant donné que l'entête contient un bouton recherche (symbole loupe), quand je clique sur ce bouton alors je peux rechercher des sentiers en tapant leurs noms
+    * étant donné qu'un bouton (symbolisé par 3 barres horizontales) est placé dans l'en-tête, quand je clique sur ce bouton alors toutes les rubriques du site apparaissent dont l'agenda des sorties ou la recherche de sentiers 
+    * étant donné que l'entête contient un bouton recherche (symbole loupe), quand je clique sur ce bouton alors je peux rechercher un sentier en tapant son nom
 
- 
+### User story 4 pied de page
++ En tant que secrétaire de l'association, je veux que le pied de page affiche les informations utiles sur l'association afin que les personnes qui le souhaitent, puissent me contacter :
+    * étant donné que le pied de page affiche le numéro de téléphone de mon poste de travail et le mail de l'association, quand un visiteur du site se trouve sur n'importe quelle page alors il pourra trouver ces informations et nous contacter
+
+### user story 5 pied de page 
++  En tant que membre de l'association et personne qui n'est pas à l'aise avec l'outil numérique, je veux retrouver les coordonnées de l'association dans le pied de page afin de les contacter depuis n'importe quelle page : 
+    * étant donné que le pied de page indique les coordonnées de l'association (téléphone, mail), quand je descends l'ascenceur d'une page, je retrouve le numéro de l'association
+    * étant donné que je consulte le site sur smartphone, quand je j'appuie sur le numéro de téléphone dans le pied de page, alors alors mon appareil me propose directement d'appeler l'association
+
+### user story 6 pied de page
++ En tant que membre de l'association et peu à l'aise avec le numérique, je veux accéder aux mentions légales depuis le pied de page afin de consulter les informations officielles de l'association 
+    * étant donné que je souhaite vérifier la gestion de mes données personnelles, quand je clique sur "mentions légales" sur le pied de page, alors le texte réglementaire s'affiche
+
+### user story 7 navigation
++ En tant que membre de l'association peu à l'aise avec l'outil numérique souhaitant passer des actualités de l'association vers la recherche de sentiers, je veux naviguer entre le site vitrine et l'application afin de vivre une expérience simple et facile :
+    * étant donné que je me trouve sur le site vitrine, quand je clique sur le bouton d'accès aux sentiers alors l'application "sentier" s'ouvre dans le même onglet avec la même charte graphique
+  
+  ### user story 8 navigation
+  + En tant que personne peu à l'aise avec le numérique, je veux voir un fil d'ariane sur les pages afin de savoir où je me trouve 
+    *  étant donné que je consulte une page, quand je regarde  sous l'en-tête, alors un fil d'Ariane affiche mon chemin
+
 Lot B : Gersende : user stories (liste, filtres, recherche)
 
 * US1 - B1 : Consulter la liste des sentiers avec photo, difficulté, durée, dénivelé, secteur :  
