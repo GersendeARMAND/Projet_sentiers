@@ -77,10 +77,6 @@ Lot A : Nicolas :
     * Étant donné que je me trouve sur le site vitrine, quand je clique sur le bouton d'accès aux sentiers alors l'application "sentiers" s'ouvre dans le même onglet avec la même charte graphique.
     * Étant donné que je me trouve sur l'application web, si je souhaite revenir au site vitrine, quand je clique sur le bouton d'accès au site vitrine, alors ce dernier s'ouvre dans le même onglet.
 
-  ### user story 6 navigation
-  + En tant que personne peu à l'aise avec le numérique, je veux voir un fil d'ariane sur les pages afin de savoir où je me trouve 
-    *  étant donné que je consulte une page, quand je regarde sous l'en-tête, alors un fil d'Ariane affiche mon chemin
-
 Lot B : Gersende : user stories (liste, filtres, recherche)
 
 * US1 - B1 : Consulter la liste des sentiers avec photo, difficulté, durée, dénivelé, secteur :  
@@ -92,17 +88,17 @@ Lot B : Gersende : user stories (liste, filtres, recherche)
 Critères d'acceptation :  
 1.  Étant donné que j'ouvre la page « Sentiers » sur mon smartphone,
     Quand la page a fini de charger,
-    Alors les 30 sentiers s'affichent sous forme de cartes. Chaque carte montre directement la photo, le nom, la difficulté, la durée, le dénivelé et le secteur.
-2.  Étant donné que je consulte une carte de sentier,
+    Alors les 30 sentiers s'affichent sous forme de cards. Chaque card montre directement la photo, le nom, la difficulté, la durée, le dénivelé et le secteur.
+2.  Étant donné que je consulte une card de sentier,
     Quand je lis sa difficulté, 
     Alors celle-ci est précisée (Facile, Moyen ou Difficile) et pas seulement indiquée par une couleur ou une icône. La photo a un texte alternatif qui reprend le nom du sentier si elle ne s'affiche pas après le chargement de la page.
 3.  Étant donné qu'un sentier m'intéresse,
-    Quand je touche sa carte (ou que je l'atteins avec la touche Tab puis que j'appuie sur Entrée), alors sa fiche détaillée s'ouvre. Toute la carte est cliquable, pas seulement le nom.
+    Quand je touche sa card (ou que je l'atteins avec la touche Tab puis que j'appuie sur Entrée), alors sa fiche détaillée s'ouvre. Toute la card est cliquable, pas seulement le nom.
 
 * US2 - B2 : Filtrer par difficulté, durée, secteur, et trier
 
 En tant que randonneur expérimenté arrivé récemment sur l'île,
-Je veux filtrer les sentiers par difficulté, durée et secteur, puis les trier par dénivelé,
+Je veux filtrer les sentiers par difficulté, durée, secteur et dénivelé,
 Afin de construire un programme de sorties progressif en commençant par les sentiers les moins exigeants.
 
 Critères d'acceptation
@@ -110,7 +106,7 @@ Critères d'acceptation
     Quand je combine plusieurs filtres (par exemple « Difficile » + secteur « Ouest » + durée « 4 h et plus »),
     Alors la liste ne garde que les sentiers qui respectent tous les filtres choisis et indique le nombre de résultats (par exemple « 4 sentiers »).
 2.  Étant donné que des sentiers sont affichés suite à l'application de mes filtres,
-    Quand j'active le tri par Dénivelé positif (D+)
+    Quand j'active le tri par exemple, par Dénivelé positif (D+)
     Alors les sentiers s'ordonnent par défaut du plus faible dénivelé au plus élevé (tri croissant) afin de me permettre d'identifier immédiatement les parcours les moins exigeants. Je peux inverser l'ordre (du plus élevé au plus faible) en cliquant à nouveau sur l'option de tri.
 3.  Étant donné que les filtres choisis ne correspondent à aucun sentier,  
     Quand la liste se met à jour,
@@ -158,7 +154,7 @@ Lot C : Éloi
     je veux pouvoir connaitre l'état du sentier
     afin de choisir une randonnée praticable et eviter un déplacement inutile ou dangeureux
 
-    Etant donnée que l'état des sentier est mis a jours régulièrement
+    Etant donnée que l'état des sentiers est mis à jour régulièrement
     Quand j'ouvre la fiche détaillée
     alors je vois écrit en toutes lettres "ouvert", "fermé" ou "déconseillé" avec un code couleur explicite
 
@@ -191,18 +187,25 @@ Lot D : Adrien :
 
 Sorties et inscriptions: 
 
-+  En tant que personne retraité débutante en randonnée, 
-   Je veux pouvoir m'inscrire facilement à une sortie,
-   Afin de ne plus perdre de temps au téléphone.
-
-   Étant donné que je suis mal entendante,
-   Quand je m'inscris en ligne,
-   Alors j'évite les problèmes d'incompréhension par téléphone.
++  En tant que visiteur ou membre de l'association,
+    Je veux pouvoir m'inscrire facilement à une sortie, soit en ligne, soit par téléphone,
+    Afin de participer à une sortie correspondant à mes disponibilités et à mon niveau.
     
+   Étant donné que je souhaite participer à une sortie,
+   Quand j'accède au formulaire d'inscription,
+   Alors je peux m'inscrire simplement et rapidement à tout moment, y compris en dehors des horaires de permanence de la secrétaire, sous réserve que les inscriptions soient ouvertes.
+
+   Étant donné que j'ai peu d'aisance en informatique,
+   Quand je suis sur la fiche de sortie,
+   Alors les coordonnées de l'association sont affichée afin de pouvoir m'inscrire via appel téléphonique
+
    Étant donné mon niveau,
    Quand je souhaite m'inscrire à une sortie débutante,
    Alors j'aimerais que le niveau soit précisé dans le formulaire d'inscription.
 
+   Étant donné qu'il n'y a plus de places pour une sortie (complet : 12)
+   Quand je souhaite m'inscrire en ligne à cette sortie,
+   Alors j'ai la possibilité de m'inscrire sur liste d'attente
 
   Favoris :
 
@@ -212,7 +215,7 @@ Sorties et inscriptions:
 
    Étant donné que je suis pratiquant régulier,
    Quand j'ouvre mon application,
-   Alors je voudrais que cela soit rapide pour retrouver une radonnée que j'ai déjà faite et non une perte de temps pour moi.
+   Alors je voudrais que cela soit rapide pour retrouver une randonnée que j'ai déjà faite et non une perte de temps pour moi.
 
    Étant donné que je ne veuille pas utliser trop de batterie sur mon téléphone pendant une sortie,
    Quand je suis sur une randonnée enregistrée dans mes favoris, 
