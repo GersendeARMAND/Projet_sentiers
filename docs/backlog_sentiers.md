@@ -64,8 +64,8 @@ Lot A : Nicolas :
   
 ### User story 3
 + En tant que personne qui n'est pas à l'aise avec le numérique, je veux que l'entête soit accessible afin de retrouver facilement mon cheminement si je m'égare dans la recherche de sentiers par nom :
-    * étant donné que je me trouve sur une page, quand je clique sur le logo de l'assocation en entête alors je reviens vers la page d'acceuil où cette rubrique est visible
-    * étant donné que je descend dans la page, quand je navigue verticalement alors l'entête est toujours visible pour que je puisse revenir à l'accueil
+    * étant donné que je me trouve sur une page, quand je clique sur le logo de l'assocation en entête alors je reviens vers la page d'accueil où cette rubrique est visible
+    * étant donné que je descends dans la page, quand je navigue verticalement alors l'entête est toujours visible pour que je puisse revenir à l'accueil
     * étant donné qu'un bouton à 3 barres horizontales est placé dans l'entête, quand je clique sur ce bouton alors toutes les rubriques du site apparaissent dont les sentiers 
     * étant donné que l'entête contient un bouton recherche (symbole loupe), quand je clique sur ce bouton alors je peux rechercher des sentiers en tapant leurs noms
 
@@ -124,7 +124,7 @@ Critères d'acceptation
 
 Lot C : Éloi 
 
-+ US1 - B4 Voir la fiche détaillée : description, étapes, équipement, accès, galerie
+* US1 - B4 : Voir la fiche détaillée : description, étapes, équipement, accès, galerie
     En tant que visiteur ou membre de l'association
     je veux pouvoir consulter la fiche détaillée d'une randonnée
     afin de savoir si le parcours me convient et ainsi de bien préparer ma sortie
@@ -141,7 +141,7 @@ Lot C : Éloi
     Quand j'ouvre sa fiche détaillée
     alors les photos s'affichent dans une galerie
 
-+ US2 - B7 Savoir si le sentier est ouvert, fermé ou déconseillé
+* US2 - B7 : Savoir si le sentier est ouvert, fermé ou déconseillé
      
     En tant que visiteur ou membre de l'association
     je veux pouvoir connaitre l'état du sentier
@@ -159,7 +159,7 @@ Lot C : Éloi
     quand j'ouvre sa fiche détaillée
     alors je vois la date de la dernière mise a jour de cet état.
 
-+ US3 - B5 Voir le point de départ sur une carte
+* US3 - B5 : Voir le point de départ sur une carte
     En tant que visiteur ou membre de l'association
     je veux pouvoir voir le point de départ d'une randonnée sur une carte
     afin de savoir où me rendre
