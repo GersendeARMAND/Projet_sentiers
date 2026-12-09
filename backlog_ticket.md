@@ -187,7 +187,18 @@
 
 ### B12. Consulter les site hors connexion pour une fiche déja ouverte 
 
-**A créer**
+| **Besoin fonctionnel** | B12. Consulter une fiche déja ouverte hors connexion | 
+| :------- | :---------- | 
+| **En tant que** | visiteur ou membre de l'association |
+| **Je veux** |  pouvoir consulter une fiche de randonnée que j'ai déja ouverte, même sans connexion |
+| **Afin de** | retrouver les informations du sentiers sur le terrain, là où le réseau est faible ou absent |
+| **critère d'acceptation 1** | Étant donné que j'ai déja ouvert la fiche détaillée d'une randonnée avec une connexion, quand je perds ma connexion puis que je rouvre cette fiche, alors la fiche s'affiche avec les informations principales ( description, étapes, équipement, accès, état du sentier) |
+| **critère d'acceptation 2** | Étant donnée que je suis hors connexion, quand j'ouvre une fiche que je n'ai jammais ouverte auparavent,  alors un message clair m'informe que cette fiche n'est pas disponible hors connexion |
+| **critère d'acceptation 3** | Étant donné que je consulte une fiche hors connexion, quand la fiche s'affiche, alors un message m'indique que je suis hors connexion, et la date de dernière mise a jour de l'état su sentier reste visible |
+| **Estimation** | 4 |
+| **Priorité** | |
+| **Maquette liée** | |
+| **Assigné à** | |
 
 ## Lot D : Sorties et inscription, Favoris, contact
 ### B9. S'inscrire à une sortie par formulaire contrôlé
