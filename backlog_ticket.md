@@ -13,7 +13,7 @@
 | **critère d'acceptation 1** | Étant donné l'affichage de l'agenda et de l'actualité de l'association sur la page d'accueil, quand je clique sur une sortie, alors les informations sur la sortie apparaissent |
 | **critère d'acceptation 2** | Étant donné que je consulte l'agenda des sorties sur un écran de smartphone, quand je zoom avec deux doigts sur l'écran, alors le texte s'agrandit et reste parfaitement lisible. |
 | **Estimation** | 4 |
-| **Priorité** | |
+| **Priorité** | Should |
 | **Maquette liée** | |
 | **Assigné à** | |
 
@@ -29,7 +29,7 @@
 | **critère d'acceptation 3** | Étant donné qu'un bouton (menu hamburger) est placé dans l'en-tête, quand je clique sur ce bouton alors toutes les rubriques du site apparaissent dont l'agenda des sorties ou la recherche de sentiers. |
 | **critère d'acceptation 4** | Étant donné que l'en-tête contient un bouton recherche (symbole loupe), quand je clique sur ce bouton alors je peux rechercher un sentier en tapant son nom |
 | **Estimation** | 4 |
-| **Priorité** | |
+| **Priorité** | Could |
 | **Maquette liée** | |
 | **Assigné à** | |
 
@@ -43,7 +43,7 @@
 | **critère d'acceptation 1** | Étant donné que le pied de page indique les coordonnées de l'association (téléphone, mail), quand je fais défiler vers le bas d'une page, je retrouve le numéro de l'association |
 | **critère d'acceptation 2** | Étant donné que je consulte le site sur smartphone, quand j'appuie sur le numéro de téléphone dans le pied de page, alors mon appareil me propose directement d'appeler l'association |
 | **Estimation** | 3 |
-| **Priorité** | |
+| **Priorité** | Should |
 | **Maquette liée** | |
 | **Assigné à** | |
 
@@ -57,7 +57,7 @@
 | **critère d'acceptation 1** | Étant donné que je souhaite vérifier la gestion de mes données personnelles, quand je clique sur le lien "mentions légales" sur le pied de page, alors le texte réglementaire recherché s'affiche |
 | **critère d'acceptation 2** | Étant donné que je souhaite connaître qui est le responsable du site, quand je clique sur le lien "mentions légales", cette information m'est clairement affichée |
 | **Estimation** | 4 |
-| **Priorité** | |
+| **Priorité** | Should |
 | **Maquette liée** | |
 | **Assigné à** | |
 
@@ -71,7 +71,7 @@
 | **critère d'acceptation 1** | Étant donné que je me trouve sur le site vitrine, quand je clique sur le bouton d'accès aux sentiers alors l'application "sentiers" s'ouvre dans le même onglet avec la même charte graphique |
 | **critère d'acceptation 2** | Étant donné que je me trouve sur l'application web, si je souhaite revenir au site vitrine, quand je clique sur le bouton d'accès au site vitrine, alors ce dernier s'ouvre dans le même onglet |
 | **Estimation** | 4 |
-| **Priorité** | |
+| **Priorité** | Could |
 | **Maquette liée** | |
 | **Assigné à** | |
 
@@ -89,7 +89,7 @@
 | **critère d'acceptation 2** | Étant donné que je consulte une card de sentier, quand je lis sa difficulté, alors celle-ci est précisée (Facile, Moyen ou Difficile) et pas seulement indiquée par couleur ou une icône. La photo a un texte alternatif qui reprend le nom du sentier si elle ne s'affiche pas après le chargement de la page. |
 | **critère d'acceptation 3** | Étant donné qu'un sentier m'intéresse, quand je touche sa card (ou que je l'atteins avec la touche Tab puis que j'appuie sur Entrée), alors sa fiche détaillée s'ouvre. toute la card est cliquable, pas seulement le nom |
 | **Estimation** | 7 |
-| **Priorité** | |
+| **Priorité** | Must |
 | **Maquette liée** | |
 | **Assigné à** | |
 
@@ -104,7 +104,7 @@
 | **critère d'acceptation 2** | Étant donné que des sentiers sont affichés suite à l'application de mes filtres, quand j'active le tri par exemple, par Dénivelé positif (D+) alors les sentiers s'ordonnent par défaut du plus faible dénivelé au plus élevé (tri croissant) afin de me permettre d'identifier immédiatement les parcours les moins exigeants. Je peux inverser l'ordre (du plus élevé au plus faible) en cliquant à nouveau sur l'option de tri. |
 | **critère d'acceptation 3** | Étant donné que les filtres choisis ne correspondent à aucun sentier, quand la liste se met à jour, alors le message « Aucun sentier ne correspond à vos critères » s'affiche avec un bouton "Réinitialiser les filtres". Ce bouton rétablit la liste complète en un seul geste. |
 | **Estimation** | 10 |
-| **Priorité** | |
+| **Priorité** | Should |
 | **Maquette liée** | |
 | **Assigné à** | |
 
@@ -119,7 +119,7 @@
 | **critère d'acceptation 2** | Étant donné que je tape vite, sans accents ni majuscules, quand je saisis « piton des neiges » ou « crete », alors la recherche trouve « Piton-des-Neiges » ou « Crêtes ». L'absence de majuscules, d'accents et de tirets ne bloquent pas la correspondance. |
 | **critère d'acceptation 3** | Étant donné que plusieurs sentiers correspondent à ma saisie, quand les résultats s'affichent, alors les sentiers dont le nom commence par le terme saisi apparaissent en premier, avant ceux qui le contiennent seulement plus loin dans le nom, ou dans sa fiche détaillée. |
 | **Estimation** | 11 |
-| **Priorité** | |
+| **Priorité** | Should |
 | **Maquette liée** | |
 | **Assigné à** | |
 
@@ -136,7 +136,7 @@
 | **critère d'acceptation 2** | Étant donné que je suis sur la fiche d'une randonnée quand je parcours la fiche, alors je vois la description, les étapes, l'équipement et l'acccès |
 | **critère d'acceptation 3** | Étant donné qu'une randonnée contient des photos Quand j'ouvre sa fiche détaillée alors les photos s'affichent dans une galerie |
 | **Estimation** | 6 |
-| **Priorité** | |
+| **Priorité** | Should |
 | **Maquette liée** | |
 | **Assigné à** | |
 
@@ -151,7 +151,7 @@
 | **critère d'acceptation 2** | Étant donné que la carte est affichée quand je zoom ou me déplace sur la carte alors je peux voir les routes et les lieux autour du point de départ |
 | **critère d'acceptation 3** | Étant donné que je suis sur la fiche détaillée d'une randonnée quand la carte ne peux pas se charger alors un message m'en informe et les coordonées du point de départ restent affichées. |
 | **Estimation** | 7 |
-| **Priorité** | |
+| **Priorité** | Could |
 | **Maquette liée** | |
 | **Assigné à** | |
 
@@ -166,7 +166,7 @@
 | **critère d'acceptation 2** | Étant donné que les données météo sont en cours de chargement, quand j'ouvre la fiche détaillée, alors un message d'attente s'affiche à la place de la météo, sans bloquer le reste de la fiche |
 | **critère d'acceptation 3** | Étant donné que le service météo ne répond pas, quand j'ouvre la fiche détaillée, alors un message m'en informe et le reste de la fiche reste entièrement utilisable |
 | **Estimation** | |
-| **Priorité** | |
+| **Priorité** | Could |
 | **Maquette liée** | |
 | **Assigné à** | |
 
@@ -181,7 +181,7 @@
 | **critère d'acceptation 2** | Étant donnée qu'un sentier est déclaré "fermé" ou "déconseillé" quand j'ouvre la fiche détaillée alors un message d'alerte avertit l'utilisateur |
 | **critère d'acceptation 3** | Étant donnée qu'un état est enregistré pour un sentier quand j'ouvre sa fiche détaillée alors je vois la date de la dernière mise a jour de cet état. |
 | **Estimation** | 4 |
-| **Priorité** | |
+| **Priorité** | Should |
 | **Maquette liée** | |
 | **Assigné à** | |
 
@@ -212,7 +212,7 @@
 | **critère d'acceptation 2** | Étant donné que j'ai peu d'aisance en informatique, quand je suis sur la fiche de sortie, alors les coordonnées de l'association sont affichées afin de pouvoir m'inscrire via appel téléphonique |
 | **critère d'acceptation 3** | Étant donné mon niveau, quand je souhaite m'inscrire à une sortie débutante, alors j'aimerais que le niveau soit précisé dans le formulaire d'inscription. |
 | **Estimation** | 6 |
-| **Priorité** | |
+| **Priorité** | Should |
 | **Maquette liée** | |
 | **Assigné à** | |
 
@@ -226,7 +226,7 @@
 | **critère d'acceptation 1** | Étant donné qu'il n'y a plus de places pour une sortie (complet : 12) quand je souhaite m'inscrire en ligne à cette sortie, alors je me retrouve directement sur liste d'attente. |
 | **critère d'acceptation 2** | Étant donné qu'un désistement est su, et que je suis en tête de la liste d'attente, quand je reçois une notification où je dois confirmer ou non ma participation à la sortie en respectant le délai imparti, alors si je valide, je suis sur la liste principale. |
 | **Estimation** | 6 |
-| **Priorité** | |
+| **Priorité** | Should |
 | **Maquette liée** | |
 | **Assigné à** | |
 
@@ -240,7 +240,7 @@
 | **critère d'acceptation 1** | Étant donné que je suis pratiquant régulier, quand j'ouvre mon application, alors je voudrais que cela soit rapide pour retrouver une randonnée que j'ai déjà faite et non une perte de temps pour moi. |
 | **critère d'acceptation 2** | Étant donné que je ne veuille pas utliser trop de batterie sur mon téléphone pendant une sortie, quand je suis sur une randonnée enregistrée dans mes favoris, alors j'aimerais pouvoir consulter les tracés des sentiers que j'ai mis en favoris en hors connexion. |
 | **Estimation** | 4 |
-| **Priorité** | |
+| **Priorité** | Could |
 | **Maquette liée** | |
 | **Assigné à** | |
 
@@ -252,8 +252,8 @@
 | **Je veux** | que l'adresse e-mail et le numéro de téléphone de "contact" soient bien visibles, |
 | **Afin de** | avoir un échange rapide avec les bénévoles de l'association. |
 | **critère d'acceptation 1** | Étant donné que les contacts sont bien visibles, quand je souhaite avoir une information, alors je ne perds pas plusieurs minutes sur le site. |
-| **critère d'acceptation 2** | Étant donné qu'il y a l'agenda et les actualités de l'association sur la première page, Quand je souhaite participer à un évènement spécial, Alors j'aurai l'information et je pourrai contacter un bénévole ou m'inscrire directement en ligne. |
+| **critère d'acceptation 2** | Étant donné qu'il y a l'agenda et les actualités de l'association sur la première page, quand je souhaite participer à un évènement spécial, alors j'aurai l'information et je pourrai contacter un bénévole ou m'inscrire directement en ligne. |
 | **Estimation** | 2 |
-| **Priorité** | |
+| **Priorité** | Should |
 | **Maquette liée** | |
 | **Assigné à** | |
