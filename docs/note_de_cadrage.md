@@ -19,10 +19,43 @@ Elle a déjà un site qui ne correspond plus à ses attentes : elle est confront
     - Guy, 43 ans, moniteur de randonnée et membre actif de l'association Sentiers, a de l'expérience en randonnée. Il veut pouvoir passer moins de temps au téléphone pour vaquer à ses réelles fonctions.
 
 4. Périmètre : ce qui est inclus / ce qui est exclu
+Ce qui est inclus :
+* Charte graphique
+    - Redaction d'une charte graphique
+* Site vitrine
+    - Présentation de l'association.
+    - Publication des actualités.
+    - Agenda des sorties.
+    - Mentions Légales
+    - Information de contact
+* Application web
+    - Catalogue des sentiers avec fiches détaillées
+    - Recherche des sentiers par nom
+    - Filtre par difficulté, durée et secteur, dénivelé
+    - Tri des sentiers
+    - Fiches détaillées des randonnées
+    - Galerie photo
+    - Localisation du point de départ sur une carte
+    - Consultation de la météo au point de départ
+    - Affichage de l'état des sentiers
+    - Enregistrement des randonnées favoris
+    - Formulaire d'inscription aux sorties
+    - Consultation hors connexion des fiches précédement ouvertes
 
-
+Ce qui est exclu :
+    - Création de comptes utilisateurs
+    - Paiement en ligne
+    - Guidage GPS en temps réel
 
 5. Contraintes : délais, technique, accessibilité, RGPD, éco-conception
+    - Application et site vitrine conçus en mobile-first
+    - Niveau AA au RGAA
+    - Page légère, inferieur à 1Mo par page
+    - Images optimisées
+    - Conformité RGPD, consentement, finalité, durée de conservation, mentions legales.
+    - Sécurité, Validation des saisies, absence d'injection de code dans les pages, dépendences à jours.
+    - Première version en ligne mi-janvier, application complète mars 2027
+    
 6. Risques et parades
 7. Organisation de l'équipe et planning des jalons
 8. Estimation de charge (en jours) par lot
