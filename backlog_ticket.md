@@ -75,6 +75,19 @@
 | **Maquette liée** | |
 | **Assigné à** | |
 
+### US.A-06 :
+
+| **Besoin fonctionnel** | site vitrine | 
+| :------- | :---------- | 
+| **En tant que** |membre de l'association habilitée à gérer le site, |
+| **Je veux** | pouvoir publier des actualités, |
+| **Afin de** | pouvoir informer nos adhérents. |
+| **critère d'acceptation 1** | Étant donné que j'ai accès à l'outil de publication, quand l'association souhaite informer les adhérents d'une nouvel évènement, alors je rédige la publication et je la publie. |
+| **critère d'acceptation 2** | Étant donné que j'ai accès à l'outil de publication, quand une information devient obsolète, plus à jour, alors je peux supprimer la publication |
+| **Estimation** | 6 |
+| **Priorité** | Should |
+| **Maquette liée** | |
+| **Assigné à** | |
 
 ## Lot B : Liste des sentiers, filtre, recherche
 
