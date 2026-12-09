@@ -5,12 +5,12 @@
 ## Lot A : Accueil, en-tête, pied de page, navigation
  ### US.A-01 :
 
-| **Besoin fonctionnel** | |
+| **Besoin fonctionnel** | B10. Lire les actualités et l'agenda (site vitrine) |
 | :------- | :---------- |
 | **En tant que** | personne qui n'est pas à l'aise avec le numérique |
 | **Je veux** | voir directement les informations sur les sorties sur la page d'accueil |
 | **Afin de** | de pouvoir m'y inscrire |
-| **critère d'acceptation 1** | Étant donné l'affichage de l'agenda et de l'actualité de l'association sur la page d'accueil, quand je clique sur une sortie, alors les informations sur les sorties apparaissent |
+| **critère d'acceptation 1** | Étant donné l'affichage de l'agenda et de l'actualité de l'association sur la page d'accueil, quand je clique sur une sortie, alors les informations sur la sortie apparaissent |
 | **critère d'acceptation 2** | Étant donné que je consulte l'agenda des sorties sur un écran de smartphone, quand je zoom avec deux doigts sur l'écran, alors le texte s'agrandit et reste parfaitement lisible. |
 | **Estimation** | 4 |
 | **Priorité** | |
@@ -19,13 +19,13 @@
 
 ### US.A-02 :
 
-| **Besoin fonctionnel** |  | 
+| **Besoin fonctionnel** | site vitrine | 
 | :------- | :---------- | 
 | **En tant que** | personne qui n'est pas à l'aise avec le numérique,|
 | **Je veux** | que l'en-tête soit accessible |
 | **Afin de** | retrouver facilement mon cheminement si je m'égare sur le site |
 | **critère d'acceptation 1** | Étant donné que je me trouve sur n'importe quelle page du site, quand je clique sur le logo de l'assocation placé sur l'en-tête alors je reviens vers la page d'accueil |
-| **critère d'acceptation 2** | Étant donné que je scroll vers le bas de page, quand je navigue verticalement alors l'entête est toujours visible pour que je puisse revenir à l'accueil |
+| **critère d'acceptation 2** | Étant donné que je scroll vers le bas de page, quand je navigue verticalement alors l'en-tête est toujours visible pour que je puisse revenir à l'accueil |
 | **critère d'acceptation 3** | Étant donné qu'un bouton (menu hamburger) est placé dans l'en-tête, quand je clique sur ce bouton alors toutes les rubriques du site apparaissent dont l'agenda des sorties ou la recherche de sentiers. |
 | **critère d'acceptation 4** | Étant donné que l'en-tête contient un bouton recherche (symbole loupe), quand je clique sur ce bouton alors je peux rechercher un sentier en tapant son nom |
 | **Estimation** | 4 |
@@ -35,7 +35,7 @@
 
 ### US.A-03 :
 
-| **Besoin fonctionnel** | | 
+| **Besoin fonctionnel** | B11. Contacter l'association, adhérer | 
 | :------- | :---------- | 
 | **En tant que** | membre de l'association et personne qui n'est pas à l'aise avec l'outil numérique, |
 | **Je veux** |  retrouver les coordonnées de l'association dans le pied de page |
@@ -49,7 +49,7 @@
 
 ### US.A-04 :
 
-| **Besoin fonctionnel** |  | 
+| **Besoin fonctionnel** | site vitrine | 
 | :------- | :---------- | 
 | **En tant que** | membre de l'association et peu à l'aise avec le numérique, |
 | **Je veux** | accéder aux mentions légales depuis le pied de page  |
@@ -63,7 +63,7 @@
 
 ### US.A-05 :
 
-| **Besoin fonctionnel** |  | 
+| **Besoin fonctionnel** | site vitrine | 
 | :------- | :---------- | 
 | **En tant que** | membre de l'association peu à l'aise avec l'outil numérique souhaitant passer des actualités de l'association vers la recherche de sentiers, |
 | **Je veux** | naviguer entre le site vitrine et l'application |
@@ -75,15 +75,12 @@
 | **Maquette liée** | |
 | **Assigné à** | |
 
-### B10. Lire les actualités et l'agenda (site vitrine)
-
-**US A COMPLETER**
 
 ## Lot B : Liste des sentiers, filtre, recherche
 
 ### B1. Consulter la liste des sentiers avec photos, difficulter, durée, dénivelé, secteur
 
-| **Besoin fonctionnel** |  | 
+| **Besoin fonctionnel** | B1. Consulter la liste des sentiers avec photo, difficulté, durée, dénivelé, secteur | 
 | :------- | :---------- | 
 | **En tant que** | randonneuse débutante qui utilise surtout son smartphone, |
 | **Je veux** | voir la liste des sentiers avec, pour chacun, l'affichage de la photo, la difficulté, la durée, le dénivelé et le secteur, |
@@ -98,7 +95,7 @@
 
 ### B2. Filtrer par difficulté, durée, secteur et trier
 
-| **Besoin fonctionnel** |  | 
+| **Besoin fonctionnel** | B2. Filtrer par difficulté, durée, secteur, et trier | 
 | :------- | :---------- | 
 | **En tant que** | En tant que randonneur expérimenté arrivé récemment sur l'île |
 | **Je veux** | filtrer les sentiers par difficulté, durée, secteur et dénivelé, |
@@ -160,7 +157,7 @@
 
 ### B6. Voir la météo du jour au point de départ
 
-| **Besoin fonctionnel** | B6. Voir la météo | 
+| **Besoin fonctionnel** | B6. Voir la météo du jour au point de départ | 
 | :------- | :---------- | 
 | **En tant que** | visiteur ou membre de l'association |
 | **Je veux** | pouvoir voir la météo du jour au point de départ de la randonnée |
@@ -193,15 +190,15 @@
 **A créer**
 
 ## Lot D : Sorties et inscription, Favoris, contact
-### B8. Enregistere ses sentiers favoris sur son appareil
+### B9. S'inscrire à une sortie par formulaire contrôlé
 
-| **Besoin fonctionnel** |  | 
+| **Besoin fonctionnel** | B9. S'inscrire à une sortie par un formulaire contrôlé | 
 | :------- | :---------- | 
 | **En tant que** | visiteur ou membre de l'association, |
 | **Je veux** | pouvoir m'inscrire facilement à une sortie, soit en ligne, soit par téléphone, |
 | **Afin de** | participer à une sortie correspondant à mes disponibilités et à mon niveau. |
 | **critère d'acceptation 1** | Étant donné que je souhaite participer à une sortie, quand j'accède au formulaire d'inscription, alors je peux m'inscrire simplement et rapidement à tout moment, y compris en dehors des horaires de permanence de la secrétaire, sous réserve que les inscriptions soient ouvertes |
-| **critère d'acceptation 2** | Étant donné que j'ai peu d'aisance en informatique, quand je suis sur la fiche de sortie, alors les coordonnées de l'association sont affichée afin de pouvoir m'inscrire via appel téléphonique |
+| **critère d'acceptation 2** | Étant donné que j'ai peu d'aisance en informatique, quand je suis sur la fiche de sortie, alors les coordonnées de l'association sont affichées afin de pouvoir m'inscrire via appel téléphonique |
 | **critère d'acceptation 3** | Étant donné mon niveau, quand je souhaite m'inscrire à une sortie débutante, alors j'aimerais que le niveau soit précisé dans le formulaire d'inscription. |
 | **Estimation** | 6 |
 | **Priorité** | |
@@ -210,7 +207,7 @@
 
 ### B9. S'inscrire à une sortie par formulaire contrôlé
 
-| **Titre** | s'inscrire à une sortie | 
+| **Besoin fonctionnel** | B9. S'inscrire à une sortie par un formulaire contrôlé | 
 | :------- | :---------- | 
 | **En tant que** | visiteur ou membre de l'association, |
 | **Je veux** | pouvoir m'inscrire sur une liste d'attente, lorsque la sortie est complète, |
@@ -222,9 +219,9 @@
 | **Maquette liée** | |
 | **Assigné à** | |
 
-### B11. Contacter l'association, adhérer
+### B8. Enregistrer ses sentiers favoris sur son appareil
 
-| **Titre** | Contacter l'association | 
+| **Besoin fonctionnel** | B8. Enregistrer ses sentiers favoris sur son appareil | 
 | :------- | :---------- | 
 | **En tant que** | personne expérimentée, |
 | **Je veux** | pouvoir enregistrer mes sentiers en favoris, |
@@ -236,9 +233,9 @@
 | **Maquette liée** | |
 | **Assigné à** | |
 
-Contact :
+### B11. Contacter l'association, adhérer
 
-| **Titre** | Contacter l'association | 
+| **Besoin fonctionnel** | B11. Contacter l'association, adhérer | 
 | :------- | :---------- | 
 | **En tant que** |  nouvel utlisateur, |
 | **Je veux** | que l'adresse e-mail et le numéro de téléphone de "contact" soient bien visibles, |
