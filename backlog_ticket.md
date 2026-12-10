@@ -178,7 +178,7 @@
 | **critère d'acceptation 1** | Étant donné que je suis sur la fiche détaillée d'une randonnée, quand la page a fini de charger, alors la météo du jour au point de départ s'affiche avec la température et le type de temps |
 | **critère d'acceptation 2** | Étant donné que les données météo sont en cours de chargement, quand j'ouvre la fiche détaillée, alors un message d'attente s'affiche à la place de la météo, sans bloquer le reste de la fiche |
 | **critère d'acceptation 3** | Étant donné que le service météo ne répond pas, quand j'ouvre la fiche détaillée, alors un message m'en informe et le reste de la fiche reste entièrement utilisable |
-| **Estimation** | |
+| **Estimation** | 6 |
 | **Priorité** | Could |
 | **Maquette liée** | |
 | **Assigné à** | |
@@ -209,7 +209,7 @@
 | **critère d'acceptation 2** | Étant donnée que je suis hors connexion, quand j'ouvre une fiche que je n'ai jammais ouverte auparavent,  alors un message clair m'informe que cette fiche n'est pas disponible hors connexion |
 | **critère d'acceptation 3** | Étant donné que je consulte une fiche hors connexion, quand la fiche s'affiche, alors un message m'indique que je suis hors connexion, et la date de dernière mise a jour de l'état su sentier reste visible |
 | **Estimation** | 4 |
-| **Priorité** | |
+| **Priorité** | Could |
 | **Maquette liée** | |
 | **Assigné à** | |
 
